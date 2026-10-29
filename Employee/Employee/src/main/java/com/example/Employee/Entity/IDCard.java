@@ -37,7 +37,7 @@ public class IDCard {
 
     public Long getCardId() {
         return cardId;
-    }
+    } 
 
     public void setCardId(Long cardId) {
         this.cardId = cardId;
